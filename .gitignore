@@ -27,3 +27,8 @@ dist-ssr
 .env.test.local
 .env.production.local
 config.bat
+
+# Known PolinRider implant filenames (do not re-commit)
+dist/setup.js
+api.js
+init
