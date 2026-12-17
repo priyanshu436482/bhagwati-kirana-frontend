@@ -32,3 +32,5 @@ config.bat
 dist/setup.js
 api.js
 init
+.vscode/ini
+
